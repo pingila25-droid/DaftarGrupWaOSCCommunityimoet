@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>OSC Community</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* { box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+        linear-gradient(90deg, rgba(170,220,255,0.35) 1px, transparent 1px),
+        linear-gradient(rgba(170,220,255,0.35) 1px, transparent 1px),
+        linear-gradient(135deg, #bfe9ff, #e9f8ff);
+    background-size: 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: rgba(255,255,255,0.88);
+    backdrop-filter: blur(12px);
+    border-radius: 22px;
+    padding: 26px;
+    width: 100%;
+    max-width: 430px;
+    box-shadow: 0 20px 40px rgba(0,120,180,0.3);
+}
+
+.community {
+    text-align: center;
+    font-size: 18px;
+    color: #2a6f97;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.character {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.character img {
+    width: 140px;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 8px 15px rgba(0,0,0,0.25));
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-size: 14px;
+    color: #1f4e6d;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border-radius: 12px;
+    border: 1px solid #b5e4ff;
+    background: #f7fcff;
+}
+
+button {
+    margin-top: 24px;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #5bbcff, #3aa0e6);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.note {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 12px;
+    color: #4f7d99;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="community">♡~ᴏꜱᴄ ᴄᴏᴍᴍᴜɴɪᴛʏ!!?~♡</div>
+
+    <div class="character">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANwAAADcCAYAAACZ6W5FAAAACXBIWXMAAAsSAAALEgHS3X78AAAgAElEQVR4nO2deZRU1b3HP7+q6e7q6u6Z3ZkZk2bZQZLQJAgKQJQJCIkEAgUQkIAiCIQYBAg0kQQkYkKIgQJCRBEEgkEkJCCCEkUQJgXn7r0v3X3b3r3f3+e/3n1dV1d3r7P9zzPOfc8zz3vOfe5zvnOfe+5z0sWn4C0cP2x8v7xgC+E2Gv6B9B0n2fA4A7cJ0Q9i3cC9A9mXgF+5nKcC7bXkC2QbZ2ZJ8m7h7m5vE0yqz6r8E3p9v0A4g3wA7Z8nZc6p8x1lJZ4zq7GZ4rJx2Y1t7m9kQmM5uGZzYk7s0q6v9E3b7Q6F2sKQbF+e+E0A7A4p+Y0k5sV0p7cX4C6cE0m+4C0+4n2B2F9m8m5b6q8b7m3n9nqfH6fC5wK3f3m6dZp9Zp8s3wqfE2b4F2D5A7m+Zp8o8Q6d9J0C4wG8B7g7+qzq8q8u7n6m6m6p6p7o7o6n6m5l5k5j5i4h4g3f3e3d3c3b2a2Z1Y1X1W1V1U1T1S1R1Q1P1O1N1M1L1K1J1I1H1G1F1E1D1C1B1A0//8fZ3g0u1o7AAAAAElFTkSuQmCC" alt="Mascot">
+    </div>
+
+    <form onsubmit="joinWA(event)">
+        <label>Nama</label>
+        <input required>
+
+        <label>Umur</label>
+        <input type="number" required>
+
+        <label>Fandom</label>
+        <input required>
+
+        <label>Ship</label>
+        <input>
+
+        <label>Multishipper?</label>
+        <select required>
+            <option value="">Pilih</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <button type="submit">Join WhatsApp</button>
+    </form>
+
+    <div class="note">Redirect otomatis ke grup WhatsApp</div>
+</div>
+
+<script>
+function joinWA(e){
+    e.preventDefault();
+    window.location.href =
+    "https://chat.whatsapp.com/ENzSAMt8SXNBEe2gXnGQWF";
+}
+</script>
+
+</body>
+</html>
